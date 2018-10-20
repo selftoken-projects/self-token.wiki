@@ -14,4 +14,7 @@ Or read our whitepaper.
 * [SELF TOKEN Official Website](https://selftoken.co/)
 * [SELF TOKEN Crowdsale Website](https://buy.selftoken.co/)
 * [SELF TOKEN Crowd-Funding Website](https://www.self.games/)
+
+## Internal
 * [Confluence](https://selfgrouptw.atlassian.net/wiki/spaces/ST/overview)
+* [SELF TOKEN Jira](https://selfgrouptw.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=ST&view=planning.nodetail)
